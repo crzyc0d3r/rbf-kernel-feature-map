@@ -1,40 +1,42 @@
-# rbf-kernel-feature-map
+# The feature map behind the RBF kernel
 
-The RBF (Gaussian) kernel — the default kernel in scikit-learn's SVM — is
-often described as "computing a dot product in an infinite-dimensional
-space without ever visiting that space." This repo makes that claim
-**concrete and checkable with numbers**, then shows why it matters for a
-classifier.
+Expand the Gaussian radial basis function (RBF) kernel into explicit
+features and measure the approximation error as you keep more terms.
+A second experiment compares linear and RBF classifiers on the same data.
 
 ## The math, briefly
 
-For 1-D inputs, the kernel is
+For scalar inputs, expanding the square separates the kernel into three factors.
 
-```
-K(x, y) = exp(-γ (x − y)²)
-```
-
-Expand the square: `K(x, y) = exp(-γx²) · exp(-γy²) · exp(2γxy)`.
-Taylor-expanding the last factor, `exp(2γxy) = Σ_m (2γ)^m x^m y^m / m!`,
-lets the whole thing be regrouped as an inner product `⟨φ(x), φ(y)⟩` with
-the explicit feature map
-
-```
-φ_m(x) = exp(-γx²) · sqrt((2γ)^m / m!) · x^m ,   m = 0, 1, 2, …
+```math
+K(x,y)=e^{-\gamma(x-y)^2}
+=e^{-\gamma x^2}e^{-\gamma y^2}e^{2\gamma xy}
 ```
 
-Infinitely many coordinates — yet evaluating `K(x, y)` costs one
-exponential. That is the **kernel trick**: operate in a huge feature space
-while only ever computing the closed-form kernel.
+Apply the Taylor series to the final factor.
+
+```math
+e^{2\gamma xy}=\sum_{m=0}^{\infty}\frac{(2\gamma)^m x^m y^m}{m!}
+```
+
+Grouping powers of $`x`$ and $`y`$ gives the inner product
+$`K(x,y)=\langle\phi(x),\phi(y)\rangle`$ with feature coordinates
+
+```math
+\phi_m(x)=e^{-\gamma x^2}\sqrt{\frac{(2\gamma)^m}{m!}}\,x^m,\qquad m=0,1,2,\ldots
+```
+
+The **kernel trick** evaluates the inner product with a single exponential
+even though the feature map has infinitely many coordinates.
 
 ## What the code verifies
 
-1. **`verify_expansion.py`** builds the *truncated* feature map with `M`
-   coordinates and measures `max |K_true − Φ Φᵀ|` over random points. The
-   error drops geometrically as `M` grows (machine precision by `M ≈ 30`
-   for γ=0.5 on [−2, 2]), and the true kernel matrix is cross-checked
-   against `sklearn.metrics.pairwise.rbf_kernel`. Saves
+1. **`verify_expansion.py`** builds a truncated map with $`M`$ coordinates
+   and measures the largest absolute entry of $`K-\Phi\Phi^{\mathsf T}`$.
+   It samples points in $`[-2,2]`$ with $`\gamma=0.5`$, cross-checks the kernel
+   against `sklearn.metrics.pairwise.rbf_kernel` and saves
    `expansion_convergence.png`.
+
 2. **`svm_boundary_demo.py`** trains `SVC(kernel="linear")` vs
    `SVC(kernel="rbf")` on interleaved half-moons: a straight line fails, the
    RBF boundary bends — because it is a *linear* separator in the
@@ -48,15 +50,7 @@ while only ever computing the closed-form kernel.
 | `svm_boundary_demo.py` | Linear vs RBF SVM decision boundaries on `make_moons` |
 | `requirements.txt` | numpy, scikit-learn, matplotlib |
 
-```mermaid
-flowchart LR
-    X[random points x] --> K[closed-form kernel exp of -gamma dx2]
-    X --> PHI[truncated feature map, M coords]
-    PHI --> DOT[phi x dot phi y]
-    K --> CMP{max abs error vs M}
-    DOT --> CMP
-    CMP --> PLOT[expansion_convergence.png]
-```
+![The feature map behind the RBF kernel workflow from random points x to expansion_convergence.png](docs/architecture.svg)
 
 ## Run it
 

@@ -1,43 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="607" height="588" viewBox="0 0 607 588" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="952" height="719" viewBox="0 0 952 719" role="img" aria-labelledby="title description">
   <title id="title">The feature map behind the RBF kernel workflow from random points x to expansion_convergence.png</title>
   <desc id="description">random points x → closed-form kernel exp of -gamma dx2. random points x → truncated feature map, M coords. truncated feature map, M coords → phi x dot phi y. closed-form kernel exp of -gamma dx2 → max abs error vs M. phi x dot phi y → max abs error vs M. max abs error vs M → expansion_convergence.png.</desc>
   <style>
-    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
-    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
-    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
-    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
-    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
-    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
-    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
-    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
-    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
-    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
-    @media(prefers-color-scheme:dark){
-      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
-      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
-    }
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #213a5b; }
   </style>
-  <defs>
-    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
-    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
-    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
-    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
-    <g id="i-split" class="glyph"><path d="M5 24h9q9 0 11-8t11-7h7l-6-6m6 6-6 6M14 24q9 0 11 8t11 7h7l-6-6m6 6-6 6"/></g>
-    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
-  </defs>
-  <rect x="1" y="1" width="605" height="586" rx="22" class="page"/>
-  <g transform="translate(26 26)">
-    <g class="gray"><path d="M269.3,68.4 C261.15,82.2 251.62,98.37 243,113 221.63,149.28 197.51,190.25 179.2,221.38" class="edge-bg"/><path d="M269.3,68.4 C261.15,82.2 251.62,98.37 243,113 221.63,149.28 197.51,190.25 179.2,221.38" class="edge"/><polygon class="arrow" points="182.3,223.21 173.97,230.26 176.09,219.55"/></g>
-    <g class="gray"><path d="M322.84,68.26 C333.91,79.15 346.43,91.45 358.33,103.14" class="edge-bg"/><path d="M322.84,68.26 C333.91,79.15 346.43,91.45 358.33,103.14" class="edge"/><polygon class="arrow" points="360.5,100.23 365.32,110.02 355.45,105.37"/></g>
-    <g class="gray"><path d="M412.9,189.33 C414.94,200.38 417.21,212.62 419.35,224.19" class="edge-bg"/><path d="M412.9,189.33 C414.94,200.38 417.21,212.62 419.35,224.19" class="edge"/><polygon class="arrow" points="422.83,223.19 421.15,233.97 415.74,224.5"/></g>
-    <g class="gray"><path d="M195.13,310.34 C208.77,321.62 223.84,334.09 237.84,345.67" class="edge-bg"/><path d="M195.13,310.34 C208.77,321.62 223.84,334.09 237.84,345.67" class="edge"/><polygon class="arrow" points="240.12,342.88 245.75,352.23 235.52,348.44"/></g>
-    <g class="gray"><path d="M387.8,306.27 C372.81,318.66 355.61,332.9 339.79,345.98" class="edge-bg"/><path d="M387.8,306.27 C372.81,318.66 355.61,332.9 339.79,345.98" class="edge"/><polygon class="arrow" points="342.38,348.52 332.15,352.31 337.79,342.96"/></g>
-    <g class="gray"><path d="M289,423.31 C289,432.86 289,443.45 289,453.67" class="edge-bg"/><path d="M289,423.31 C289,432.86 289,443.45 289,453.67" class="edge"/><polygon class="arrow" points="292.61,453.49 289,463.79 285.4,453.49"/></g>
-    <g class="ink"><rect class="node" x="179.5" y="0" width="219" height="68" rx="14"/><circle class="well" cx="210.5" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(197.3,20.8) scale(.55)"/><text x="310" y="40" class="main">random points x</text></g>
-    <g class="violet"><rect class="node" x="0" y="234" width="300" height="76" rx="14"/><circle class="well" cx="31" cy="272" r="20"/><use xlink:href="#i-chip" transform="translate(17.8,258.8) scale(.55)"/><text x="171" y="266.5" class="main">closed-form kernel exp of</text><text x="171" y="289.5" class="main">-gamma dx2</text></g>
-    <g class="green"><rect class="node" x="257" y="113" width="298" height="76" rx="14"/><circle class="well" cx="288" cy="151" r="20"/><use xlink:href="#i-grid" transform="translate(274.8,137.8) scale(.55)"/><text x="427" y="145.5" class="main">truncated feature map, M</text><text x="427" y="168.5" class="main">coords</text></g>
-    <g class="blue"><rect class="node" x="327" y="238" width="202" height="68" rx="14"/><circle class="well" cx="358" cy="272" r="20"/><use xlink:href="#i-stack" transform="translate(344.8,258.8) scale(.55)"/><text x="449" y="278" class="main">phi x dot phi y</text></g>
-    <g class="amber"><rect class="node" x="168" y="355" width="242" height="68" rx="14"/><circle class="well" cx="199" cy="389" r="20"/><use xlink:href="#i-split" transform="translate(185.8,375.8) scale(.55)"/><text x="310" y="395" class="main">max abs error vs M</text></g>
-    <g class="ink"><rect class="node" x="128" y="468" width="322" height="68" rx="14"/><circle class="well" cx="159" cy="502" r="20"/><use xlink:href="#i-check" transform="translate(145.8,488.8) scale(.55)"/><text x="310" y="508" class="main">expansion_convergence.png</text></g>
+  <rect x="1" y="1" width="950" height="717" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+    <g transform="translate(31 29)">
+  <g color="#57e0cb"><path d="M431.85,74.56 C418.78,89.6 403.5,107.22 389.68,123.17 355.41,162.72 316.73,207.37 287.37,241.3" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M431.85,74.56 C418.78,89.6 403.5,107.22 389.68,123.17 355.41,162.72 316.73,207.37 287.37,241.3"/><polygon points="292.34,243.3 278.98,250.98 282.38,239.31" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M517.71,74.4V79.41Q517.71,93.41 531.71,93.41H560.62Q574.62,93.41 574.62,107.41V112.42" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M517.71,74.4V79.41Q517.71,93.41 531.71,93.41H560.62Q574.62,93.41 574.62,107.41V112.42"/><polygon points="568.22,110.92 574.62,122.92 581.02,110.92" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#8eb5ff"><path d="M662.13,206.37 C665.4,218.41 669.04,231.76 672.47,244.37" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M662.13,206.37 C665.4,218.41 669.04,231.76 672.47,244.37"/><polygon points="678.05,243.28 675.36,255.03 666.68,244.71" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#ffad79"><path d="M312.91,414.27V419.52Q312.91,433.52 326.91,433.52H367.4Q381.4,433.52 381.4,447.52V452.78" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M312.91,414.27V419.52Q312.91,433.52 326.91,433.52H367.4Q381.4,433.52 381.4,447.52V452.78"/><polygon points="375,451.28 381.4,463.28 387.8,451.28" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#ffad79"><path d="M621.88,409.83V417.48Q621.88,431.48 607.88,431.48H558.89Q544.89,431.48 544.89,445.48V453.12" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M621.88,409.83V417.48Q621.88,431.48 607.88,431.48H558.89Q544.89,431.48 544.89,445.48V453.12"/><polygon points="538.49,451.62 544.89,463.62 551.29,451.62" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#ffad79"><path d="M463.44,537.41 C463.44,547.82 463.44,559.36 463.44,570.5" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M463.44,537.41 C463.44,547.82 463.44,559.36 463.44,570.5"/><polygon points="469.23,570.3 463.44,581.53 457.67,570.3" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#dae8fa"><rect x="287.85" y="0" width="351.19" height="74.12" rx="37.06" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(306.35 21.56) scale(0.775)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="482.44" y="44.65" class="inverse" font-size="23">random points x</text></g>
+  <g color="#57e0cb"><text x="240.54" y="301.56" class="hero" font-size="26">K(x, y) = exp(−γ(x − y)²)</text><g transform="translate(129.54 333.9) scale(0.9250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="83" y="5" width="74" height="70" rx="10" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><rect x="96" y="17" width="48" height="46" rx="6" fill="currentColor" fill-opacity=".1"/><path d="M31 19H83M157 19h52" stroke-opacity=".45"/><circle cx="31" cy="19" r="4" fill="currentColor" stroke="none"/><circle cx="209" cy="19" r="4" fill="currentColor" stroke="none"/><path d="M51 33H83M157 33h32" stroke-opacity=".45"/><circle cx="51" cy="33" r="4" fill="currentColor" stroke="none"/><circle cx="189" cy="33" r="4" fill="currentColor" stroke="none"/><path d="M31 47H83M157 47h52" stroke-opacity=".45"/><circle cx="31" cy="47" r="4" fill="currentColor" stroke="none"/><circle cx="209" cy="47" r="4" fill="currentColor" stroke="none"/><path d="M51 61H83M157 61h32" stroke-opacity=".45"/><circle cx="51" cy="61" r="4" fill="currentColor" stroke="none"/><circle cx="189" cy="61" r="4" fill="currentColor" stroke="none"/><path d="M104 43h9l6-15 6 24 6-12h6" stroke-width="2.5"/></g></g></g>
+  <g color="#57e0cb"><rect x="412.13" y="123.17" width="477.87" height="82.84" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="651.06" y="171.85" class="main" font-size="22">truncated feature map, M coords</text></g>
+  <g color="#8eb5ff"><text x="686.34" y="301.56" class="hero" font-size="26">φ(x) · φ(y)</text><g transform="translate(575.34 329.54) scale(0.9250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="25" y="6" width="166" height="47" rx="6" fill="#101b2a"/><rect x="37" y="16" width="166" height="47" rx="6" fill="#101b2a"/><rect x="49" y="26" width="166" height="47" rx="6" fill="#101b2a"/><path d="M65 39h69" stroke-width="3" opacity="1.0"/><path d="M65 49h107" stroke-width="3" opacity="0.8"/><path d="M65 59h92" stroke-width="3" opacity="0.6"/><circle cx="194" cy="41" r="6" fill="#101b2a"/></g></g></g>
+  <g color="#ffad79"><rect x="269.41" y="462.95" width="388.07" height="74.12" rx="15" fill="#35282a" stroke="#b9734e" stroke-width="1.7"/><text x="463.44" y="507.27" class="main" font-size="22">max abs error vs M</text></g>
+  <g color="#dae8fa"><rect x="205.26" y="586.12" width="516.36" height="74.12" rx="37.06" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(223.76 607.68) scale(0.775)" stroke="#3e71bf" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="482.44" y="630.77" class="inverse" font-size="23">expansion_convergence.png</text></g>
   </g>
 </svg>

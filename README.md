@@ -66,5 +66,5 @@ python svm_boundary_demo.py    # why it matters for SVMs
   just infinitely many coordinates of them.
 - Truncating the map shows the equivalence numerically; the kernel avoids
   the truncation question entirely.
-- The main pain of kernel methods: you pay for the trick with an `n × n`
+- The main pain of kernel methods: you pay for the trick with an $`n\times n`$
   kernel matrix, so training scales poorly with dataset size.
